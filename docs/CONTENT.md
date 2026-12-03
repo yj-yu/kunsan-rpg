@@ -17,3 +17,4 @@
 | --- | --- |
 | 군산사범학교로 시작(연도는 자료마다 1946, 1947로 달라 글에 넣지 않음), 1966년 군산교육대학, HASS대학과 ONSE대학 | 한국민족문화대백과사전 「군산대학교」 https://encykorea.aks.ac.kr/Article/E0006646 |
 | 박물관: 군산 새만금 지역 유일의 국립대 박물관, 약 5천 점, 해양민속실 | 한국민족문화대백과사전 「군산대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069264 |
+| 2026년 황룡 Festival Week(5월 26~28일), 게임 속 이달의 행사 | https://www.kns.tv/news/articleView.html?idxno=1002817 |
