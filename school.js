@@ -295,3 +295,5 @@ window.SCHOOL.landmarks = [
 
 /* 교내 셔틀 이름(공용 school-routes.js, vehicles.js). 정류장은 위 shuttleStops. 실제 교내 순환버스 노선은 공개 자료에서 확인되지 않아 게임용으로 고른 자리 */
 window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["짬뽕", "Spicy seafood noodles", "🌶️", 1.17, 120], ["박대구이", "Grilled sole", "🐟", 1.13, 160]];
