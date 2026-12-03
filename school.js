@@ -292,3 +292,6 @@ window.SCHOOL.landmarks = [
  {"id": "march1", "kind": "obelisk", "at": [726.1, -987.2], "name": ["3·1운동 기념탑", "March 1st Movement Monument"], "about": ["군산의 3·1 만세운동을 기리는 기념탑이에요.", "A monument to the March 1st independence protests in Gunsan."], "h": 12},
  {"id": "mascot", "kind": "animal", "at": [360, 30]}
 ];
+
+/* 교내 셔틀 이름(공용 school-routes.js, vehicles.js). 정류장은 위 shuttleStops. 실제 교내 순환버스 노선은 공개 자료에서 확인되지 않아 게임용으로 고른 자리 */
+window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"] }, window.SCHOOL.shuttle || {});
