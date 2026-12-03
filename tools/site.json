@@ -1,0 +1,191 @@
+{
+ "school": "국립군산대학교",
+ "school_en": "Kunsan National University",
+ "name": "국립군산대학교 군산캠퍼스",
+ "name_en": "Kunsan National University, Gunsan campus",
+ "origin": [
+  126.6805,
+  35.9455
+ ],
+ "bbox": [
+  126.669,
+  35.934,
+  126.693,
+  35.956
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 345733566,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|학사|석류관|매화관|동백관|모란관|누리관|외국인관리동|dormitory"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe|복지관"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|스포츠과학관|문화관|아카데미홀|gym"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|admin"
+  ],
+  [
+   "lab",
+   "연구|실험|실습|센터|양어장|공장|institute|lab"
+  ]
+ ],
+ "overrides": {
+  "대학본부": {
+   "en": "University Headquarters"
+  },
+  "중앙도서관": {
+   "en": "Central Library"
+  },
+  "황룡도서관": {
+   "en": "Hwangryong Library"
+  },
+  "제1학생회관": {
+   "en": "Student Center 1"
+  },
+  "제2학생회관": {
+   "en": "Student Center 2"
+  },
+  "종합교육관": {
+   "en": "General Education Hall"
+  },
+  "인문대학": {
+   "en": "College of Humanities"
+  },
+  "사회과학대학": {
+   "en": "College of Social Sciences"
+  },
+  "예술대학": {
+   "en": "College of Arts"
+  },
+  "음악관": {
+   "en": "Music Hall"
+  },
+  "아카데미홀": {
+   "en": "Academy Hall"
+  },
+  "스포츠과학관": {
+   "en": "Sports Science Hall"
+  },
+  "디지털정보관": {
+   "en": "Digital Information Hall"
+  },
+  "황룡문화관": {
+   "en": "Hwangryong Cultural Center"
+  },
+  "두드림센터": {
+   "en": "Do-Dream Center"
+  },
+  "창업보육센터": {
+   "en": "Startup Incubation Center"
+  },
+  "산학협력관": {
+   "en": "Industry Cooperation Hall"
+  },
+  "공동실험실습관": {
+   "en": "Joint Lab Building"
+  },
+  "문무관": {
+   "en": "Munmu Hall"
+  },
+  "기숙사": {
+   "en": "Dormitory"
+  },
+  "기숙사관리동": {
+   "en": "Dormitory Office"
+  },
+  "외국인관리동": {
+   "en": "International Residence Office"
+  },
+  "누리관": {
+   "en": "Nuri Hall"
+  },
+  "석류관": {
+   "en": "Seongnyu Hall"
+  },
+  "매화관": {
+   "en": "Maehwa Hall"
+  },
+  "동백관": {
+   "en": "Dongbaek Hall"
+  },
+  "모란관": {
+   "en": "Moran Hall"
+  },
+  "양어장": {
+   "en": "Fish Farm"
+  },
+  "식품가공실습관": {
+   "en": "Food Processing Lab"
+  },
+  "기관실습실": {
+   "en": "Marine Engine Lab"
+  },
+  "공과대학부속공장": {
+   "en": "Engineering Workshop"
+  },
+  "자동차부품TIC부속공장": {
+   "en": "Auto Parts TIC Workshop"
+  },
+  "시설보수팀": {
+   "en": "Facilities Maintenance"
+  },
+  "흡연장": {
+   "en": "Smoking Area"
+  },
+  "공과대학1호관": {
+   "en": "Engineering Bldg 1"
+  },
+  "공과대학2호관": {
+   "en": "Engineering Bldg 2"
+  },
+  "공과대학3호관": {
+   "en": "Engineering Bldg 3"
+  },
+  "공과대학4호관": {
+   "en": "Engineering Bldg 4"
+  },
+  "공과대학5호관": {
+   "en": "Engineering Bldg 5"
+  },
+  "자연과학대학1호관": {
+   "en": "Natural Sciences Bldg 1"
+  },
+  "자연과학대학2호관": {
+   "en": "Natural Sciences Bldg 2"
+  },
+  "자연과학대학3호관": {
+   "en": "Natural Sciences Bldg 3"
+  },
+  "자연과학대학4호관": {
+   "en": "Natural Sciences Bldg 4"
+  },
+  "해양과학대학1호관": {
+   "en": "Ocean Science Bldg 1"
+  },
+  "해양과학대학2호관": {
+   "en": "Ocean Science Bldg 2"
+  }
+ },
+ "overrides_osm": {
+  "1315547852": {
+   "n": "종합체육관",
+   "en": "Main Gymnasium"
+  }
+ }
+}
