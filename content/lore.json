@@ -1,0 +1,29 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "정문 건너 동쪽으로 조금만 가면 은파호수공원이에요. 봄 벚꽃이 장난 아니에요.", "en": "Head east across from the main gate and you reach Eunpa Lake Park. The spring cherry blossoms are something else."},
+  {"t": "시험 끝나면 은파 호숫가 한 바퀴가 국룰이에요. 머리가 비워져요.", "en": "After exams, a lap around Eunpa Lake is the rule. It clears your head."},
+  {"t": "학교 상징에 황룡이 있대요. 저도 졸업할 땐 용이 되어 있겠죠.", "en": "The yellow dragon is one of the school symbols. Maybe I'll be a dragon by graduation."},
+  {"t": "봄에 개나리 피면 학교 꽃이 핀 거예요. 노란 길이 쭉 생겨요.", "en": "When forsythia blooms, the school flower is out. A yellow path opens up everywhere."},
+  {"t": "학교 나무가 느티나무래요. 여름엔 그 그늘이 최고의 휴게실이에요.", "en": "The school tree is the zelkova. In summer its shade is the best lounge on campus."},
+  {"t": "바다가 가까워서 바람에 짠 내가 섞여 오는 날이 있어요.", "en": "The sea is close, so some days the wind carries a hint of salt."},
+  {"t": "단과대학 이름이 HASS, ONSE 같은 영어 약자예요. 처음엔 암호인 줄 알았어요.", "en": "Some colleges go by English acronyms like HASS and ONSE. At first I thought they were codes."},
+  {"t": "새만금에도 캠퍼스가 있대요. 바다 바로 앞이라 바람이 더 세다고 들었어요.", "en": "There's a Saemangeum campus too. I hear it's right by the sea and even windier."},
+  {"t": "예전 수산대학 시절엔 실습선 타고 먼 바다까지 나갔대요. 멋있어요.", "en": "Back in the fisheries college days, students sailed far out on training ships. That's cool."},
+  {"t": "군산 시내 옛 골목은 걷기만 해도 시간 여행 같아요. 주말 산책 코스예요.", "en": "The old streets downtown feel like time travel. They're my weekend walk."},
+  {"t": "정문 앞 큰길 이름이 대학로예요. 어느 학교 앞이든 다 대학로 같긴 하지만요.", "en": "The road at the main gate is Daehak-ro. Then again, every campus seems to have one."},
+  {"t": "교훈이 진리탐구, 문화창조, 사회봉사래요. 오늘은 진리탐구를 낮잠으로 대신했어요.", "en": "The motto is Truth, Culture, Service. Today my search for truth turned into a nap."},
+  {"t": "시험 기간에 캠퍼스가 조용해지면 갈매기 소리가 들릴 때도 있어요.", "en": "When campus goes quiet for exams, sometimes you can hear gulls."},
+  {"t": "캠퍼스가 넓어서 강의실 옮길 때 빠른 걸음은 기본이에요.", "en": "The campus is big, so a brisk walk between classes is standard."}
+ ],
+ "near": [
+  {"rx": "중앙도서관|황룡도서관", "t": "도서관 이름에도 황룡이 들어가요. 여기서 밤새면 용 될지도 몰라요.", "en": "Even a library here is named for the yellow dragon. Pull an all-nighter and you might become one."},
+  {"rx": "황룡문화관", "t": "황룡문화관에서 행사 있으면 캠퍼스 사람 절반은 여기 와요.", "en": "When something's on at Hwangnyong Culture Hall, half the campus shows up."},
+  {"rx": "해양과학대학", "t": "해양과학대학 쪽 사람들은 바다 얘기만 나오면 눈이 반짝여요.", "en": "Folks from the College of Ocean Science light up whenever the sea comes up."},
+  {"rx": "양어장", "t": "양어장이에요. 물고기가 저보다 규칙적으로 밥을 먹어요.", "en": "That's the fish farm. The fish eat on a better schedule than I do."},
+  {"rx": "석류관|매화관|동백관|모란관", "t": "기숙사 이름이 석류, 매화, 동백, 모란이에요. 꽃밭에 사는 기분이에요.", "en": "The dorms are named pomegranate, plum blossom, camellia and peony. Like living in a garden."},
+  {"rx": "학생회관", "t": "학생회관은 1, 2가 있어요. 약속 잡을 땐 꼭 번호까지 말해요.", "en": "There are Student Centers 1 and 2. Always say the number when you set a meeting."},
+  {"rx": "대학본부", "t": "대학본부예요. 학기 초엔 서류 들고 오가는 사람이 많아요.", "en": "That's the University Headquarters. At the start of term people stream in with paperwork."},
+  {"rx": "종합체육관", "t": "종합체육관에서 응원 연습하는 소리가 밖까지 들려요.", "en": "You can hear cheer practice from the gym all the way outside."}
+ ]
+}
