@@ -12,6 +12,8 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
+    # 템플릿 저장소 자체는 배포하지 않는다(Pages를 켜지 않음). 학교 저장소에서만 돈다
+    if: github.repository != 'yj-yu/univ-rpg-template'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
