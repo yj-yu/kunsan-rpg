@@ -297,5 +297,5 @@ window.SCHOOL.landmarks = [
 window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["짬뽕", "Spicy seafood noodles", "🌶️", 1.17, 120], ["박대구이", "Grilled sole", "🐟", 1.13, 160]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 자료(학교 누리집, 위키미디어 공용, 지역 신문)에서 건물별 외벽 근거를 찾지 못해 80~90년대 지방 국립대 일반형(콘크리트 띠창과 벽돌 반반)으로 두고, 본부와 도서관, 새 산학 건물만 이름으로 정함
-window.SCHOOL.facades = { mix: { ribbon: .45, brick: .4, glass: .1, stone: .05 }, names: [["대학본부","stone"], ["중앙도서관|황룡도서관","stone"], ["산학협력관|창업보육센터","glass"], ["학생회관","ribbon"], ["부속공장|기관실습실|양어장|식품가공실습관","ribbon"], ["체육관|스포츠과학관","ribbon"], ["시설보수팀|흡연장","ribbon"]] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 자료(학교 누리집, 위키미디어 공용, 지역 신문)에서 건물별 외벽 근거를 찾지 못해 80~90년대 지방 국립대 일반형(콘크리트 띠창과 벽돌 반반)으로 두고, 본부와 도서관, 새 산학 건물만 이름으로 정함 로드뷰(2026-12-04): 공과대학 2호관은 밝은 황토빛 벽돌 5층에 흰 창틀, 계단실만 짙은 벽돌.
+window.SCHOOL.facades = { mix: {brick:.6, ribbon:.25, stone:.08, glass:.07}, names: [["대학본부","stone"], ["중앙도서관|황룡도서관","stone"], ["산학협력관|창업보육센터","glass"], ["학생회관","ribbon"], ["부속공장|기관실습실|양어장|식품가공실습관","ribbon"], ["체육관|스포츠과학관","ribbon"], ["시설보수팀|흡연장","ribbon"]], tint: {brick:"#ffffff"}, brick: "#c98c62" };
