@@ -18,3 +18,12 @@
 | 군산사범학교로 시작(연도는 자료마다 1946, 1947로 달라 글에 넣지 않음), 1966년 군산교육대학, HASS대학과 ONSE대학 | 한국민족문화대백과사전 「군산대학교」 https://encykorea.aks.ac.kr/Article/E0006646 |
 | 박물관: 군산 새만금 지역 유일의 국립대 박물관, 약 5천 점, 해양민속실 | 한국민족문화대백과사전 「군산대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069264 |
 | 2026년 황룡 Festival Week(5월 26~28일), 게임 속 이달의 행사 | https://www.kns.tv/news/articleView.html?idxno=1002817 |
+
+## 이야기 길(tales.json)
+이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(1962 수산초급대학, 실습선 세 척, 1979 인가, 1983 미룡동 이전과 25만여 평, 1991 종합대, 2023 국립, 황룡, 개나리, 느티나무, HASS와 ONSE, 해양민속실, 꽃 이름 기숙사)를 다시 엮고 아래 자료를 더했다. 문장은 새로 썼다.
+
+| 내용 | 출처 |
+| --- | --- |
+| 실습선 새해림호 2019년 5월 취항, 2,996톤, 길이 96.45m, 110명, 해마다 90일 해상 실습 | 전북일보 2019-05-06 https://jjan.kr/article/20190506673307 |
+| 2026 황룡 Festival Week 5월 26~28일 대운동장, 학술문화제와 대동제 함께, 사흘 내내 비 | KNS뉴스통신 https://www.kns.tv/news/articleView.html?idxno=1002817 |
+| 박물관 해양민속실(어구, 해양 신앙 영상), 소장품 5천여 점 | 한국민족문화대백과 「군산대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069264 |

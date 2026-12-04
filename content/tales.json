@@ -1,0 +1,372 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "sea",
+   "icon": "⚓",
+   "n": "바다로 가는 학교",
+   "intro": "이 학교의 뿌리 하나는 1962년 문을 연 군산수산초급대학이다. 지금도 해양과학대학 사람들은 배를 타고 바다로 실습을 나간다. 항구 도시 대학의 바다 냄새를 따라가 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^해양과학대학1호관$"
+     },
+     "n": "해양과학대학 1호관",
+     "t": "수산전문대학 시절엔 실습선 세 척으로 해마다 먼 바다 항해를 나갔다. 그 수산 교육의 줄기가 1992년 군산대학교와 합쳐져 여기까지 왔다.",
+     "en": {
+      "n": "Ocean Science Building 1",
+      "t": "Back in the fisheries college days, three training ships sailed far out to sea every year. That line of fisheries education joined Kunsan National University in 1992 and led here."
+     }
+    },
+    {
+     "at": {
+      "near": "^양어장$"
+     },
+     "n": "양어장",
+     "t": "물고기를 기르며 연구하는 곳. 여기 물고기들은 대개 학생보다 규칙적으로 밥을 먹는다.",
+     "en": {
+      "n": "Fish Farm",
+      "t": "Where fish are raised for research. The fish here eat on a more regular schedule than most students."
+     }
+    },
+    {
+     "at": {
+      "near": "^기관실습실$"
+     },
+     "n": "기관실습실",
+     "t": "배의 심장인 기관을 미리 손에 익히는 곳. 바다에 나가기 전에 기름 냄새부터 친해진다.",
+     "en": {
+      "n": "Engine Practice Lab",
+      "t": "Where you get to know a ship's heart, its engine, before going to sea. You make friends with the smell of oil first."
+     }
+    },
+    {
+     "at": {
+      "near": "^해양과학대학2호관$"
+     },
+     "n": "해양과학대학 2호관",
+     "t": "2019년 5월 군산항에서 새 실습선 새해림호가 취항했다. 2,996톤, 길이 96m 남짓에 110명까지 탄다. 해마다 90일쯤 나라 안팎 바다로 실습을 나간다.",
+     "en": {
+      "n": "Ocean Science Building 2",
+      "t": "In May 2019 the new training ship Saeharim entered service at Gunsan Port: 2,996 tons, about 96 meters long, room for 110. It spends about 90 days a year training at sea, at home and abroad."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2019년 취항한 군산대 실습선 이름은?",
+    "o": [
+     "새해림호",
+     "황룡호",
+     "은파호"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What's the name of the training ship Kunsan launched in 2019?",
+     "o": [
+      "Saeharim",
+      "Hwangnyong",
+      "Eunpa"
+     ]
+    }
+   },
+   "en": {
+    "n": "The School That Goes to Sea",
+    "intro": "One root of this school is the Gunsan Fisheries Junior College, opened in 1962. Ocean Science students still board ships for training at sea. Follow the salt air of a port city university."
+   }
+  },
+  {
+   "id": "dragon",
+   "icon": "🐉",
+   "n": "황룡을 찾아서",
+   "intro": "학교 상징 가운데 하나가 황룡이다. 도서관에도 문화관에도 축제에도 황룡 이름이 붙어 있다. 미룡동으로 이사 온 학교의 이야기와 함께 용의 흔적을 찾아보자.",
+   "xp": 75,
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "1983년 3월 학교는 시내 동흥남동에서 이곳 미룡동으로 옮겨 왔다. 이때 마련한 땅이 25만여 평이다. 정류장 이름도 그냥 '군산대정문'이다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "In March 1983 the school moved here to Miryong-dong from downtown Dongheungnam-dong, onto about 250,000 pyeong of land. Even the bus stop is just called Kunsan Univ. Main Gate."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "1979년 군산대학으로 인가를 받고 1991년 종합대학교가 되었다. 2023년 11월 16일엔 이름 앞에 '국립'을 붙였다.",
+     "en": {
+      "n": "University Headquarters",
+      "t": "Approved as Kunsan College in 1979, it became a full university in 1991. On November 16, 2023 it added 'National' to its name."
+     }
+    },
+    {
+     "at": {
+      "near": "^황룡도서관$"
+     },
+     "n": "황룡도서관",
+     "t": "도서관 이름에도 황룡이 들어간다. 여기서 밤을 새우면 용이 된다는 농담이 있는데, 확인된 사례는 아직 없다.",
+     "en": {
+      "n": "Hwangnyong Library",
+      "t": "Even the library carries the yellow dragon's name. The joke is that pulling an all-nighter here turns you into a dragon. No confirmed cases yet."
+     }
+    },
+    {
+     "at": {
+      "near": "^황룡문화관$"
+     },
+     "n": "황룡문화관",
+     "t": "큰 행사가 있으면 캠퍼스 사람 절반이 여기 모인다. 용의 이름을 단 무대다.",
+     "en": {
+      "n": "Hwangnyong Culture Hall",
+      "t": "When there's a big event, half the campus gathers here. A stage that bears the dragon's name."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "군산대가 미룡동으로 옮겨 온 해는?",
+    "o": [
+     "1962년",
+     "1983년",
+     "2013년"
+    ],
+    "a": 1,
+    "en": {
+     "q": "When did Kunsan move to Miryong-dong?",
+     "o": [
+      "1962",
+      "1983",
+      "2013"
+     ]
+    }
+   },
+   "en": {
+    "n": "In Search of the Yellow Dragon",
+    "intro": "One of the school's symbols is the yellow dragon, Hwangnyong. The library, the culture hall and the festival all carry its name. Look for traces of the dragon along with the story of the move to Miryong-dong."
+   }
+  },
+  {
+   "id": "forsythia",
+   "icon": "🌼",
+   "n": "개나리 피고 축제 오고",
+   "intro": "학교 꽃은 개나리, 나무는 느티나무다. 봄이 오면 노란 길이 생기고, 5월엔 황룡 Festival Week가 대운동장을 채운다. 캠퍼스의 쉼터와 축제 자리를 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "spot": "pond"
+     },
+     "n": "캠퍼스 연못",
+     "t": "황룡도서관 동쪽으로 길게 휘어진 연못. 시험 기간엔 여기서 한숨 돌린다. 바람이 바다 쪽에서 불면 짠 내가 살짝 섞인다.",
+     "en": {
+      "n": "Campus Pond",
+      "t": "A long curving pond east of Hwangnyong Library. In exam season this is where people catch their breath. When the wind comes off the sea, there's a hint of salt."
+     }
+    },
+    {
+     "at": {
+      "near": "^제1학생회관$"
+     },
+     "n": "제1학생회관",
+     "t": "학생회관은 1과 2가 있다. 약속 잡을 땐 꼭 번호까지 말해야 한 시간을 안 헤맨다.",
+     "en": {
+      "n": "Student Union 1",
+      "t": "There's a Student Union 1 and 2. Always say the number when making plans, or you'll spend an hour looking for each other."
+     }
+    },
+    {
+     "at": {
+      "spot": "field"
+     },
+     "n": "대운동장",
+     "t": "5월 황룡 Festival Week 때 학술제와 대동제가 함께 이 운동장에서 열린다. 2026년엔 사흘 내내 비가 왔는데도 학생과 주민들이 우비를 입고 끝까지 자리를 지켰다.",
+     "en": {
+      "n": "Main Field",
+      "t": "In May, the Hwangnyong Festival Week brings the academic fair and the student festival here together. In 2026 it rained all three days, and students and neighbors stayed to the end in raincoats."
+     }
+    },
+    {
+     "at": {
+      "near": "^석류관$|^매화관$|^동백관$|^모란관$"
+     },
+     "n": "꽃 이름 기숙사",
+     "t": "기숙사 이름이 석류, 매화, 동백, 모란이다. 개나리 학교 안에 꽃밭이 하나 더 있는 셈이다.",
+     "en": {
+      "n": "Flower named dorms",
+      "t": "The dorms are named Pomegranate, Plum Blossom, Camellia and Peony. A forsythia school with another flower garden inside."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "군산대 학교 꽃은 무엇일까요?",
+    "o": [
+     "개나리",
+     "진달래",
+     "동백"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What is Kunsan's school flower?",
+     "o": [
+      "Forsythia",
+      "Azalea",
+      "Camellia"
+     ]
+    }
+   },
+   "en": {
+    "n": "Forsythia Blooms, Festival Comes",
+    "intro": "The school flower is the forsythia and the tree the zelkova. Spring brings yellow paths, and in May the Hwangnyong Festival Week fills the main field. Walk the campus's resting spots and festival grounds."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "scale",
+   "icon": "🐲",
+   "n": "황룡 비늘",
+   "d": "학교 상징 황룡이 떨어뜨린 금빛 비늘 하나.",
+   "at": {
+    "near": "^황룡도서관$"
+   },
+   "en": {
+    "n": "Yellow dragon scale",
+    "d": "A golden scale shed by the school's yellow dragon."
+   }
+  },
+  {
+   "id": "bloom",
+   "icon": "🌼",
+   "n": "개나리 가지",
+   "d": "학교 꽃 개나리 한 가지. 3월이면 제일 먼저 핀다.",
+   "at": {
+    "spot": "pond"
+   },
+   "en": {
+    "n": "Forsythia sprig",
+    "d": "A sprig of the school flower, first to bloom in March."
+   }
+  },
+  {
+   "id": "zelkova",
+   "icon": "🌳",
+   "n": "느티나무 잎",
+   "d": "학교 나무 느티나무 잎. 여름엔 이 그늘이 최고의 휴게실이다.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Zelkova leaf",
+    "d": "A leaf from the school tree, whose summer shade is the best lounge."
+   }
+  },
+  {
+   "id": "rope",
+   "icon": "🪢",
+   "n": "실습선 밧줄 매듭",
+   "d": "새해림호 실습에서 배운 매듭. 풀기는 묶기보다 어렵다.",
+   "at": {
+    "near": "^해양과학대학2호관$"
+   },
+   "en": {
+    "n": "Training ship knot",
+    "d": "A knot learned aboard the Saeharim. Untying is harder than tying."
+   }
+  },
+  {
+   "id": "fish",
+   "icon": "🐟",
+   "n": "양어장 물고기 비늘",
+   "d": "양어장 물고기가 남긴 반짝이는 비늘.",
+   "at": {
+    "near": "^양어장$"
+   },
+   "en": {
+    "n": "Fish farm scale",
+    "d": "A shiny scale left by a fish farm resident."
+   }
+  },
+  {
+   "id": "net",
+   "icon": "🎣",
+   "n": "해양민속 어구",
+   "d": "박물관 해양민속실에 있을 법한 작은 어구. 바다 도시 학교의 물건이다.",
+   "at": {
+    "near": "^해양과학대학1호관$"
+   },
+   "en": {
+    "n": "Sea folk fishing gear",
+    "d": "Small fishing gear like the ones in the museum's maritime folk room. Very much a port city school item."
+   }
+  },
+  {
+   "id": "raincoat",
+   "icon": "🧥",
+   "n": "축제 우비",
+   "d": "2026년 비 오는 황룡 Festival Week를 버틴 우비. 아직 덜 말랐다.",
+   "at": {
+    "spot": "field"
+   },
+   "en": {
+    "n": "Festival raincoat",
+    "d": "A raincoat that survived the rainy 2026 Hwangnyong Festival Week. Still not quite dry."
+   }
+  },
+  {
+   "id": "abbr",
+   "icon": "🔤",
+   "n": "HASS, ONSE 이름표",
+   "d": "영어 약자로 된 단과대학 이름표. 처음 보면 암호 같다.",
+   "at": {
+    "near": "^인문대학$|^사회과학대학$"
+   },
+   "en": {
+    "n": "HASS and ONSE tag",
+    "d": "College name tags in English acronyms. Look like codes at first."
+   }
+  },
+  {
+   "id": "ticket",
+   "icon": "🎫",
+   "n": "군산대정문 버스표",
+   "d": "정문 정류장에서 쓴 버스표. 은파호수공원까지 가는 길이 적혀 있다.",
+   "at": {
+    "spot": "gate"
+   },
+   "en": {
+    "n": "Main Gate bus ticket",
+    "d": "A bus ticket from the Main Gate stop, with the way to Eunpa Lake Park written on it."
+   }
+  },
+  {
+   "id": "pomegranate",
+   "icon": "🍎",
+   "n": "석류관 석류",
+   "d": "꽃 이름 기숙사 석류관 앞에서 굴러온 석류 하나.",
+   "at": {
+    "near": "^석류관$"
+   },
+   "en": {
+    "n": "Seongnyu Hall pomegranate",
+    "d": "A pomegranate that rolled out from Pomegranate Hall."
+   }
+  },
+  {
+   "id": "mapbox",
+   "icon": "📦",
+   "n": "1983 이삿짐",
+   "d": "동흥남동에서 미룡동으로 올 때 쓰던 상자. 25만 평은 상자가 많이 필요했겠다.",
+   "at": {
+    "near": "^황룡문화관$"
+   },
+   "en": {
+    "n": "1983 moving box",
+    "d": "A box from the move to Miryong-dong. 250,000 pyeong must have taken a lot of boxes."
+   }
+  }
+ ]
+}
