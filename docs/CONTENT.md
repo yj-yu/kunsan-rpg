@@ -28,3 +28,10 @@
 | 2026 황룡 Festival Week 5월 26~28일 대운동장, 학술문화제와 대동제 함께, 사흘 내내 비 | KNS뉴스통신 https://www.kns.tv/news/articleView.html?idxno=1002817 |
 | 박물관 해양민속실(어구, 해양 신앙 영상), 소장품 5천여 점 | 한국민족문화대백과 「군산대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069264 |
 - 동아리: https://kunsan.ac.kr/iphak/index.kunsan?menuCd=DOM_000001216009000000 , https://www.kunsan.ac.kr/dongari/index.kunsan?menuCd=DOM_000013902001000000 , https://dhnews.co.kr/news/view/179510881020178
+
+## 바람의 실험 노트 (2026-12-04)
+
+- 2026-12-02 대학 공식 소식: 12월 1일 한국에너지공단과 해상풍력 운영 및 유지보수 기술 교육 협약을 체결했다. https://www.kunsan.ac.kr/board/view.kunsan?boardId=BBS_0000021&dataSid=1390484&menuCd=DOM_000000105001008000
+- 2026-10-21 대학 공식 소식: 신재생에너지 분야 교육 견학. https://www.kunsan.ac.kr/board/view.kunsan?boardId=BBS_0000021&dataSid=1388588&menuCd=DOM_000000105001008000
+- 산학협력관 위치: 대학 산학협력단 공식 안내 https://www.kunsan.ac.kr/sanhak/index.kunsan?menuCd=DOM_000004001006000000
+- 실제 지도에 있는 공과대학3호관, 공동실험실습관, 디지털정보관, 산학협력관 바깥을 방문한다. 학생, 전시, 관찰 카드 및 활동은 게임 창작이며 실제 설비의 위치나 조작 방법을 재현하지 않는다. 이미지나 실존 인물 정보는 사용하지 않았다.
