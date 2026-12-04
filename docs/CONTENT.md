@@ -27,3 +27,4 @@
 | 실습선 새해림호 2019년 5월 취항, 2,996톤, 길이 96.45m, 110명, 해마다 90일 해상 실습 | 전북일보 2019-05-06 https://jjan.kr/article/20190506673307 |
 | 2026 황룡 Festival Week 5월 26~28일 대운동장, 학술문화제와 대동제 함께, 사흘 내내 비 | KNS뉴스통신 https://www.kns.tv/news/articleView.html?idxno=1002817 |
 | 박물관 해양민속실(어구, 해양 신앙 영상), 소장품 5천여 점 | 한국민족문화대백과 「군산대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069264 |
+- 동아리: https://kunsan.ac.kr/iphak/index.kunsan?menuCd=DOM_000001216009000000 , https://www.kunsan.ac.kr/dongari/index.kunsan?menuCd=DOM_000013902001000000 , https://dhnews.co.kr/news/view/179510881020178

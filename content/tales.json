@@ -494,5 +494,34 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "거리공연예술동아리 꾼",
+   "d": "공연 동아리. 기타와 앰프를 들고 캠퍼스 길목에 서면 그곳이 무대가 된다.",
+   "en": {
+    "n": "Kkun street performance club",
+    "d": "A performance club. Wherever they stand with a guitar and an amp, the campus path turns into a stage."
+   }
+  },
+  {
+   "n": "농구 동아리 흑룡",
+   "d": "호남권 대학 동아리 농구대회를 함께 열었다. 천막 앞에서 패스 한 번 받아 보라고 공을 던진다.",
+   "en": {
+    "n": "Heukryong basketball club",
+    "d": "They co-hosted a basketball tournament for university clubs in the Honam region. At the tent they toss you the ball and ask for a pass."
+   }
+  },
+  null,
+  null,
+  {
+   "n": "천체 관측 동아리 CU",
+   "d": "학술 동아리. 맑은 밤이면 망원경을 펴 두고 지나가는 사람에게 달 표면을 보여 준다.",
+   "en": {
+    "n": "CU stargazing club",
+    "d": "An academic club. On clear nights they set up telescopes and show passers-by the surface of the Moon."
+   }
+  },
+  null
  ]
 }
