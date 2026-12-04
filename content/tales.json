@@ -235,8 +235,10 @@
    },
    "en": {
     "n": "Yellow dragon scale",
-    "d": "A golden scale shed by the school's yellow dragon."
-   }
+    "d": "A golden scale shed by the school's yellow dragon.",
+    "h": "The house of books named after a dragon"
+   },
+   "h": "용 이름을 단 책의 집"
   },
   {
    "id": "bloom",
@@ -248,8 +250,10 @@
    },
    "en": {
     "n": "Forsythia sprig",
-    "d": "A sprig of the school flower, first to bloom in March."
-   }
+    "d": "A sprig of the school flower, first to bloom in March.",
+    "h": "The pond where yellow blossoms show first in spring"
+   },
+   "h": "봄이면 노란 꽃이 먼저 비치는 연못"
   },
   {
    "id": "zelkova",
@@ -261,8 +265,10 @@
    },
    "en": {
     "n": "Zelkova leaf",
-    "d": "A leaf from the school tree, whose summer shade is the best lounge."
-   }
+    "d": "A leaf from the school tree, whose summer shade is the best lounge.",
+    "h": "Under big shade, by the building where decisions are made"
+   },
+   "h": "큰 그늘 아래, 학교 일을 정하는 건물"
   },
   {
    "id": "rope",
@@ -274,8 +280,10 @@
    },
    "en": {
     "n": "Training ship knot",
-    "d": "A knot learned aboard the Saeharim. Untying is harder than tying."
-   }
+    "d": "A knot learned aboard the Saeharim. Untying is harder than tying.",
+    "h": "Near the second marine science building"
+   },
+   "h": "바다 과학 두 번째 건물 근처"
   },
   {
    "id": "fish",
@@ -287,8 +295,10 @@
    },
    "en": {
     "n": "Fish farm scale",
-    "d": "A shiny scale left by a fish farm resident."
-   }
+    "d": "A shiny scale left by a fish farm resident.",
+    "h": "The campus pond where fish are raised"
+   },
+   "h": "물고기가 자라는 캠퍼스 못"
   },
   {
    "id": "net",
@@ -300,8 +310,10 @@
    },
    "en": {
     "n": "Sea folk fishing gear",
-    "d": "Small fishing gear like the ones in the museum's maritime folk room. Very much a port city school item."
-   }
+    "d": "Small fishing gear like the ones in the museum's maritime folk room. Very much a port city school item.",
+    "h": "Beside the first marine science building"
+   },
+   "h": "바다 과학 첫 번째 건물 곁"
   },
   {
    "id": "raincoat",
@@ -313,8 +325,10 @@
    },
    "en": {
     "n": "Festival raincoat",
-    "d": "A raincoat that survived the rainy 2026 Hwangnyong Festival Week. Still not quite dry."
-   }
+    "d": "A raincoat that survived the rainy 2026 Hwangnyong Festival Week. Still not quite dry.",
+    "h": "The big field that survived a rainy festival"
+   },
+   "h": "비 오는 축제를 버틴 넓은 마당"
   },
   {
    "id": "abbr",
@@ -326,8 +340,10 @@
    },
    "en": {
     "n": "HASS and ONSE tag",
-    "d": "College name tags in English acronyms. Look like codes at first."
-   }
+    "d": "College name tags in English acronyms. Look like codes at first.",
+    "h": "Near the buildings for humanities and social science"
+   },
+   "h": "인문과 사회를 공부하는 건물 근처"
   },
   {
    "id": "ticket",
@@ -339,8 +355,10 @@
    },
    "en": {
     "n": "Main Gate bus ticket",
-    "d": "A bus ticket from the Main Gate stop, with the way to Eunpa Lake Park written on it."
-   }
+    "d": "A bus ticket from the Main Gate stop, with the way to Eunpa Lake Park written on it.",
+    "h": "The gate bus stop that carries the school's name"
+   },
+   "h": "학교 이름이 붙은 정문 정류장"
   },
   {
    "id": "pomegranate",
@@ -352,8 +370,10 @@
    },
    "en": {
     "n": "Seongnyu Hall pomegranate",
-    "d": "A pomegranate that rolled out from Pomegranate Hall."
-   }
+    "d": "A pomegranate that rolled out from Pomegranate Hall.",
+    "h": "The dorm named after a red fruit"
+   },
+   "h": "붉은 열매 이름을 단 기숙사"
   },
   {
    "id": "mapbox",
@@ -365,8 +385,10 @@
    },
    "en": {
     "n": "1983 moving box",
-    "d": "A box from the move to Miryong-dong. 250,000 pyeong must have taken a lot of boxes."
-   }
+    "d": "A box from the move to Miryong-dong. 250,000 pyeong must have taken a lot of boxes.",
+    "h": "Beside the culture building named after a dragon"
+   },
+   "h": "용 이름을 단 문화 건물 곁"
   }
  ],
  "folks": [
@@ -394,8 +416,16 @@
      "The Saehaerim first sailed from Gunsan Port in May 2019. 2,996 tons, room for 110.",
      "We're at sea about 90 days a year, so half a semester is on the deck.",
      "I dropped a knot somewhere. Take it as is, don't untie it. Untying is the hard part."
+    ],
+    "after": [
+     "If you made it to Marine Science Building 2, you've done the full tour of sea studies.",
+     "Come meet us at Gunsan Port after the next training voyage. Everyone swears the ground sways when we step off."
     ]
-   }
+   },
+   "after": [
+    "해양과학대학 2호관까지 왔으면 바다 공부 한 바퀴 다 돈 거야.",
+    "다음 실습 항해 끝나면 군산항으로 마중 와 줘. 배에서 내리면 다들 땅이 흔들린다고 난리야."
+   ]
   },
   {
    "id": "dragonnight",
@@ -419,8 +449,16 @@
      "They say pull an all-nighter here and you'll become a dragon. Haven't seen anyone pull it off yet.",
      "The library, the culture hall, the festival all carry the Yellow Dragon's name. This school really loves its dragon.",
      "Leaving last night I saw something glint gold. I've decided it's a dragon scale."
+    ],
+    "after": [
+     "Saw Hwangnyong Hall too? After every dragon-named spot, you might have grown a scale.",
+     "Step out of the library at dawn on the last exam day and the sky is gold. That's the real yellow dragon I've seen."
     ]
-   }
+   },
+   "after": [
+    "황룡문화관까지 다 봤어요? 용 이름 붙은 데를 다 돌았으니 이제 비늘 하나쯤은 생겼을지도요.",
+    "시험 끝나는 날 새벽에 도서관 나와 보면 하늘이 금빛이에요. 그게 제가 본 진짜 황룡이에요."
+   ]
   },
   {
    "id": "raincoat",
@@ -491,8 +529,16 @@
      "The school moved here to Miryong-dong from Dongheungnam-dong downtown in March 1983. About 250,000 pyeong of land back then.",
      "The stop is just called 'Kunsan Univ. Main Gate'. Can't get easier than that.",
      "I dropped a bus ticket with the way to Eunpa Lake Park on it. Go in spring when the forsythia blooms."
+    ],
+    "after": [
+     "Did the whole loop? You only feel 250,000 pyeong once you walk it.",
+     "If you come in spring, see the cherry blossoms at Eunpa Lake Park across from the gate. It's one bus stop."
     ]
-   }
+   },
+   "after": [
+    "한 바퀴 다 돌았어요? 25만 평이 걸어 보면 실감 나지요.",
+    "봄에 오면 정문 건너 은파호수공원 벚꽃까지 보고 가요. 버스 한 정거장이면 돼요."
+   ]
   }
  ],
  "clubs": [

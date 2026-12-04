@@ -36,5 +36,22 @@
   {"id": "fall", "months": [9], "icon": "🍁", "t": "2학기 개강", "en": "Fall semester begins", "hint": "기숙사에 짐 풀기", "hintEn": "Unpack in the dorms", "rx": "^기숙사$", "xp": 50, "say": "개강하니 기숙사 엘리베이터 앞 줄이 다시 생겼어요.", "sayEn": "The semester's back, and so is the line for the dorm elevator."},
   {"id": "zelkova", "months": [10, 11], "icon": "🍂", "t": "느티나무 물드는 가을", "en": "Zelkova trees in autumn color", "hint": "대학본부 앞 학교 나무 보러 가기", "hintEn": "Go see the school tree by University Headquarters", "rx": "대학본부", "xp": 50, "say": "학교 나무가 느티나무래요. 가을엔 잎 색이 하루하루 달라요.", "sayEn": "The school tree is the zelkova. In autumn its leaves change color by the day."},
   {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "방학에도 돌아가는 실험실 들르기", "hintEn": "Visit a lab that keeps running over break", "kind": "lab", "xp": 50, "say": "방학이라 캠퍼스는 조용한데 실험 장비 소리는 그대로예요.", "sayEn": "Campus is quiet for the break, but the lab equipment hums on."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "개나리처럼 오늘은 내가 제일 먼저 피어난다. 1교시도 거뜬하다.", "en": "Like the forsythia, you bloom first today. Even first period is a breeze."},
+   {"t": "은파호수공원 물빛이 고운 날. 수업 끝나고 한 바퀴 돌자.", "en": "Eunpa Lake Park is lovely today. Take a lap after class."},
+   {"t": "황룡도서관에서 밤을 새워도 내일 아침이 상쾌하다.", "en": "Even after an all-nighter at Hwangnyong Library, tomorrow morning feels fresh."},
+   {"t": "'군산대정문' 정류장에서 버스를 기다리는 시간이 짧다.", "en": "The wait at the 'Kunsan Univ. Main Gate' stop is short."},
+   {"t": "학생회관 약속은 '제1'까지 말해 두면 오늘은 엇갈리지 않는다.", "en": "Say 'Student Union 1' when you make plans and you won't miss each other today."},
+   {"t": "군산 시내 빵집 줄이 오늘따라 짧다.", "en": "The line at the famous bakery downtown is short today."}
+  ],
+  "items": [
+   {"i": "🐉", "n": "황룡 비늘", "en": {"n": "Golden dragon scale"}},
+   {"i": "🌼", "n": "개나리 가지", "en": {"n": "Forsythia sprig"}},
+   {"i": "🍃", "n": "느티나무 잎", "en": {"n": "Zelkova leaf"}},
+   {"i": "🪢", "n": "실습선 밧줄 매듭", "en": {"n": "Training ship rope knot"}},
+   {"i": "🥖", "n": "군산 단팥빵", "en": {"n": "Gunsan red bean bread"}}
+  ]
+ }
 }
