@@ -14,7 +14,11 @@
   {"t": "정문 앞 큰길 이름이 대학로예요. 어느 학교 앞이든 다 대학로 같긴 하지만요.", "en": "The road at the main gate is Daehak-ro. Then again, every campus seems to have one."},
   {"t": "교훈이 진리탐구, 문화창조, 사회봉사래요. 오늘은 진리탐구를 낮잠으로 대신했어요.", "en": "The motto is Truth, Culture, Service. Today my search for truth turned into a nap."},
   {"t": "시험 기간에 캠퍼스가 조용해지면 갈매기 소리가 들릴 때도 있어요.", "en": "When campus goes quiet for exams, sometimes you can hear gulls."},
-  {"t": "캠퍼스가 넓어서 강의실 옮길 때 빠른 걸음은 기본이에요.", "en": "The campus is big, so a brisk walk between classes is standard."}
+  {"t": "캠퍼스가 넓어서 강의실 옮길 때 빠른 걸음은 기본이에요.", "en": "The campus is big, so a brisk walk between classes is standard."},
+  {"t": "새해림호 실습 다녀온 선배는 한동안 땅이 흔들리는 것 같대요.", "en": "Seniors back from training on the Sae Haerim say the ground keeps swaying for a while."},
+  {"t": "주말엔 군산 원도심 빵집 줄 서러 가요. 줄도 군산 구경의 일부예요.", "en": "On weekends I go line up at a bakery in old Gunsan. The line is part of the sightseeing."},
+  {"t": "새만금 방조제 따라 달리면 바다가 끝도 없이 이어져요. 드라이브는 친구 차로요.", "en": "Driving along the Saemangeum seawall, the sea goes on forever. In a friend's car, of course."},
+  {"t": "겨울엔 서해 바람이 매워서 목도리는 필수예요. 은파 산책은 봄까지 미뤄요.", "en": "In winter the west sea wind bites, so a scarf is a must. Eunpa walks wait until spring."}
  ],
  "near": [
   {"rx": "중앙도서관|황룡도서관", "t": "도서관 이름에도 황룡이 들어가요. 여기서 밤새면 용 될지도 몰라요.", "en": "Even a library here is named for the yellow dragon. Pull an all-nighter and you might become one."},
@@ -24,7 +28,18 @@
   {"rx": "석류관|매화관|동백관|모란관", "t": "기숙사 이름이 석류, 매화, 동백, 모란이에요. 꽃밭에 사는 기분이에요.", "en": "The dorms are named pomegranate, plum blossom, camellia and peony. Like living in a garden."},
   {"rx": "학생회관", "t": "학생회관은 1, 2가 있어요. 약속 잡을 땐 꼭 번호까지 말해요.", "en": "There are Student Centers 1 and 2. Always say the number when you set a meeting."},
   {"rx": "대학본부", "t": "대학본부예요. 학기 초엔 서류 들고 오가는 사람이 많아요.", "en": "That's the University Headquarters. At the start of term people stream in with paperwork."},
-  {"rx": "종합체육관", "t": "종합체육관에서 응원 연습하는 소리가 밖까지 들려요.", "en": "You can hear cheer practice from the gym all the way outside."}
+  {"rx": "종합체육관", "t": "종합체육관에서 응원 연습하는 소리가 밖까지 들려요.", "en": "You can hear cheer practice from the gym all the way outside."},
+  {"rx": "기관실습실", "t": "기관실습실에선 기름 냄새랑 엔진 소리가 섞여 나와요. 배 안에 들어온 기분이에요.", "en": "The engine lab smells of oil and hums with engines. It feels like being inside a ship."},
+  {"rx": "식품가공실습관", "t": "식품가공실습관 앞을 지나면 가끔 고소한 냄새가 나요. 실습 날인가 봐요.", "en": "Walk past the food processing lab and sometimes it smells delicious. Must be a lab day."},
+  {"rx": "공과대학", "t": "공대 1호관부터 5호관까지 다 도는 날엔 만보기 숫자가 제일 높아요.", "en": "On days I visit engineering buildings 1 through 5, my step count hits its peak."},
+  {"rx": "예술대학|음악관", "t": "예술대학 쪽에선 해 질 무렵 금관악기 소리가 은파 쪽으로 퍼져 나가요.", "en": "Around sunset, brass from the arts college drifts toward Eunpa."},
+  {"rx": "인문대학|사회과학대학", "t": "인문대 앞 느티나무 그늘에서 발표 대본을 외우면 신기하게 잘 외워져요.", "en": "Memorize a presentation script in the zelkova shade by the humanities building and it oddly sticks."},
+  {"rx": "자연과학대학", "t": "자연대 실험실 창가엔 물 시료 병이 줄 서 있어요. 이름표가 다 붙어 있어요.", "en": "The science lab windowsills hold a row of water sample bottles, every one labeled."},
+  {"rx": "스포츠과학관", "t": "스포츠과학관에서 나온 사람들은 하나같이 계단을 두 칸씩 올라가요.", "en": "Everyone leaving the sports science building takes the stairs two at a time."},
+  {"rx": "물빛다리광장", "t": "물빛다리 밤 조명이 켜지면 은파 호수가 거울처럼 반짝여요.", "en": "When the Mulbit Bridge lights come on at night, Eunpa Lake shines like a mirror."},
+  {"rx": "아카데미홀", "t": "아카데미홀 특강 있는 날엔 앞자리부터 노트북 불빛이 켜져요.", "en": "On lecture days at Academy Hall, laptop screens light up from the front rows."},
+  {"rx": "디지털정보관", "t": "디지털정보관 컴퓨터실은 과제 마감 전날이면 빈자리가 사라져요.", "en": "The Digital Information building's computer lab has no empty seats the night before a deadline."},
+  {"rx": "창업보육센터", "t": "창업보육센터 앞에선 시제품 상자를 든 사람이 자주 보여요. 다들 바빠 보여요.", "en": "Outside the startup incubator you often see someone carrying a prototype box. Everyone looks busy."}
  ],
  "seasons": [
   {"id": "start", "months": [3], "icon": "🌼", "t": "개나리 피는 새 학기", "en": "Forsythia and a new semester", "hint": "황룡문화관 앞 지나며 새 학기 분위기 느끼기", "hintEn": "Walk past Hwangnyong Culture Hall and soak in the new semester", "rx": "황룡문화관", "xp": 50, "say": "3월이면 학교 꽃 개나리부터 피어요. 1983년 3월에 이 캠퍼스로 이사 왔다더라고요.", "sayEn": "In March the school flower, forsythia, blooms first. The school moved to this campus in March 1983, too."},
