@@ -296,6 +296,80 @@
         "n": "The Wind Notebook",
         "intro": "A fictional activity inspired by Kunsan's offshore wind research and training. Walk to four places to prepare a pretend wind energy exhibit. No real equipment operation or time limit."
       }
+    },
+    {
+      "id": "ssalmut",
+      "icon": "🌾",
+      "n": "쌀뭍방죽 이야기",
+      "intro": "학교 둘레의 은파호수공원은 처음부터 공원이 아니었다. 옛 이름은 미제지, 우리말로 쌀뭍방죽이라 부르던 농사용 저수지다. 이름이 남은 자리를 따라 호수의 나이를 세어 보자.",
+      "xp": 70,
+      "steps": [
+        {
+          "at": {
+            "poi": "^군산대후문$"
+          },
+          "n": "방죽으로 가는 길",
+          "t": "학교를 나서면 큰 호수가 가깝다. 지금은 산책하고 벚꽃 보러 가는 공원이지만, 오래전 이 물은 둘레 논에 댈 물을 모아 두던 방죽이었다.",
+          "en": {
+            "n": "The way to the reservoir",
+            "t": "Step outside the campus and a big lake is close by. Today it's a park for walks and cherry blossoms, but long ago this water was a reservoir that held water for the rice paddies around it."
+          }
+        },
+        {
+          "at": {
+            "poi": "^미제지주차장$"
+          },
+          "n": "이름이 남은 자리",
+          "t": "주차장 이름에 옛 이름 미제지가 아직 붙어 있다. 한자로 쌀 미(米), 둑 제(堤), 못 지(池)를 쓰고 우리말로는 쌀뭍방죽이라 했다. 쌀 농사를 먹여 살리던 둑이라는 뜻이 이름에 담겨 있다.",
+          "en": {
+            "n": "A name that stayed",
+            "t": "The parking lot still carries the old name, Mije-ji. Written with the characters for rice, embankment, and pond, it was also called Ssalmut Bangjuk in plain Korean. The name itself says this dam fed the rice farms."
+          }
+        },
+        {
+          "at": {
+            "area": "^은파호수공원$"
+          },
+          "n": "오백 년 넘은 기록",
+          "t": "15세기에 펴낸 지리책 『신증동국여지승람』에 이미 이 방죽이 나온다. 둘레가 일만구백십 척, 약 6.9km로 적혀 있다. 고려 말 무렵 쌓은 큰 방죽으로 짐작된다.",
+          "en": {
+            "n": "A record over 500 years old",
+            "t": "The reservoir already appears in the Sinjeung Dongguk Yeoji Seungnam, a geography book from the 1500s, which gives its circumference as 10,910 cheok, about 6.9 km. It's thought to have been built around the end of the Goryeo period."
+          }
+        },
+        {
+          "at": {
+            "area": "^물빛다리광장$"
+          },
+          "n": "방죽 위의 다리",
+          "t": "1985년 저수지와 둘레 작은 산까지 약 172만㎡가 국민관광지로 지정되며 공원이 되었다. 호수를 가로지르는 물빛다리는 길이 370m, 너비 3m의 걷는 현수교다. 논에 물 대던 방죽이 이제 사람을 건네준다.",
+          "en": {
+            "n": "A bridge over the old dam",
+            "t": "In 1985 the reservoir and the small hills around it, about 1.72 million square meters, were designated a national tourist site and became a park. The Mulbit Bridge across the lake is a 370 m long, 3 m wide pedestrian suspension bridge. A dam that once watered paddies now carries people across."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "은파호수의 옛 이름 미제지를 우리말로는 무엇이라 불렀을까요?",
+        "o": [
+          "쌀뭍방죽",
+          "물빛방죽",
+          "은빛못"
+        ],
+        "a": 0,
+        "en": {
+          "q": "What was the old reservoir Mije-ji called in plain Korean?",
+          "o": [
+            "Ssalmut Bangjuk",
+            "Mulbit Bangjuk",
+            "Eunbit Mot"
+          ]
+        }
+      },
+      "en": {
+        "n": "The Story of Ssalmut Reservoir",
+        "intro": "Eunpa Lake Park near campus didn't start as a park. Its old name was Mije-ji, called Ssalmut Bangjuk in plain Korean, a farm reservoir. Follow the places where the old name survives and count the lake's age."
+      }
     }
   ],
   "finds": [
