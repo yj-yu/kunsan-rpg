@@ -243,6 +243,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "tideline",
+   "icon": "🌊",
+   "n": "선유도 봉사 준비팀",
+   "d": "기숙사 친구들과 해양 플로킹을 준비한다. 캠퍼스 안에서만 진행하는 창작 이야기.",
+   "color": "#167d83",
+   "xp": 180,
+   "en": {
+    "n": "Seonyudo Volunteer Crew",
+    "d": "Prepare a coastal cleanup with residence hall friends in this fictional on-campus story."
+   },
+   "steps": [
+    {
+     "b": "누리관",
+     "t": "누리관 밖에서 봉사 준비 노트 받기(E)",
+     "say": "친구가 접어 둔 노트를 건넨다. 첫 줄에는 '바다에 가기 전 준비부터!'라고 쓰여 있다.",
+     "en": {
+      "t": "Collect the prep notebook outside Nuri Hall (E)",
+      "say": "A friend hands you a folded notebook. Its first line reads: Prepare before heading to the sea!"
+     }
+    },
+    {
+     "b": "황룡도서관",
+     "t": "황룡도서관에서 안내문 초안 정리(E)",
+     "say": "모의 안내문에 날씨 확인과 안전한 관찰 원칙을 적는다. 그림 한 장을 넣으니 글이 훨씬 짧아졌다.",
+     "en": {
+      "t": "Draft an information sheet at Hwangryong Library (E)",
+      "say": "You add weather checks and safe observation guidelines to the mock sheet. One illustration saves a paragraph."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "연못 주변을 걸으며 관찰 기록하기",
+     "say": "물에 들어가지 않고 산책길에서 모의 관찰표를 채운다. 바람이 종이를 넘겨 준다.",
+     "en": {
+      "t": "Record observations from the pond path",
+      "say": "You fill in a practice observation sheet from the path without entering the water. The breeze turns a page for you."
+     }
+    },
+    {
+     "b": "제1학생회관",
+     "t": "학생회관에서 준비물 카드 검토(E)",
+     "say": "팀원이 카드에 체크 표시를 한다. 마지막 칸은 '함께 돌아오기'다.",
+     "en": {
+      "t": "Review supply cards at Student Center 1 (E)",
+      "say": "A teammate checks the cards. The last box reads: Return together."
+     }
+    },
+    {
+     "b": "황룡문화관",
+     "t": "황룡문화관에서 모의 결과 전시(E)",
+     "say": "친구들이 작은 전시판에 스티커를 붙인다. 오늘은 캠퍼스에서 연습 완료, 실제 바다 활동은 별개의 이야기다.",
+     "en": {
+      "t": "Present a mock display at Hwangryong Cultural Center (E)",
+      "say": "Friends add stickers to the display. Today's campus rehearsal is complete; the real coastal activity is a separate story."
+     }
+    }
+   ]
   }
  ]
 }

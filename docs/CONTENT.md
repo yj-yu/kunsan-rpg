@@ -54,3 +54,11 @@
 | 새만금캠퍼스 오식도동 국가산업단지 안 지상 5층, 2013년 기계자동차공학부, 제어로봇공학과, 조선공학과 이전 | 전북일보 https://www.jjan.kr/article/20130829481691 |
 | 2024년 통학버스 전면 무료, 26대에서 31대, 천원의 아침밥과 아메리카노 7년째, 새 생활관 모든 호실 비상벨 전국 처음, 개강일 황룡도서관 앞 웰컴떡 800개 | 전북일보 https://jjan.kr/article/20240905580077 |
 | 외국 160여 개 대학과 자매결연(이와테대, 북경이공대, 보이시주립대 등) | 한국민족문화대백과 「군산대학교」 https://encykorea.aks.ac.kr/Article/E0006646 |
+
+
+## 선유도 봉사 준비팀 및 건물 보정 (2026-12-07)
+
+- 누리관: 공식 생활관 안내(지상 13층) https://www.kunsan.ac.kr/dormi/index.kunsan?menuCd=DOM_000000702001003000 및 2015-04-09 준공 소식 https://www.kunsan.ac.kr/board/view.kunsan?boardId=BBS_0000021&dataSid=30692&menuCd=DOM_000000105001008001 ; 기존 OSM way 1212349000 윤곽 유지, 6층/23.2m에서 13층/44.1m로 변경. 높이는 13×3.3+1.2m 가정, 실측 아님.
+- 황룡문화관: 공식 박물관 시설 안내 https://www.kunsan.ac.kr/museum/index.kunsan?menuCd=DOM_000005201004000000 에서 박물관 1~2층 구성 확인. 건물 전체가 2층인지는 별도 건축물대장 확인 필요. 게임에서는 2층/8.8m 추정 모델로 보정(기존 OSM way 367153995 윤곽 유지).
+- 2026-04-10 선유도 해양 플로킹: 대학 공식 보도(4월 13일) https://www.kunsan.ac.kr/board/view.kunsan?boardId=BBS_0000021&dataSid=1376638&menuCd=DOM_000000105001008000 및 대학저널 https://www.dhnews.co.kr/news/view/1065581354620859 . 미룡캠퍼스 소재는 https://en.wikipedia.org/wiki/Kunsan_National_University 와 공식 안내 https://www.kunsan.ac.kr/index.kunsan?menuCd=DOM_000000102006001000 교차 확인.
+- 역할, 대화, 모의 안내문 및 전시는 창작이며 선유도 자체는 지도에 추가하지 않음. 사진, 텍스처, 실존 인물, 실내 출입 정보 사용 없음. 나무위키 원문 접근 실패. OSM 원본 재조회, Mapillary, 외관 및 브라우저 검증은 미수행.

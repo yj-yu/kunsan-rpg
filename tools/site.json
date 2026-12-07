@@ -86,7 +86,9 @@
    "en": "Digital Information Hall"
   },
   "황룡문화관": {
-   "en": "Hwangryong Cultural Center"
+   "en": "Hwangryong Cultural Center",
+   "fl": 2,
+   "h": 8.8
   },
   "두드림센터": {
    "en": "Do-Dream Center"
@@ -113,7 +115,9 @@
    "en": "International Residence Office"
   },
   "누리관": {
-   "en": "Nuri Hall"
+   "en": "Nuri Hall",
+   "fl": 13,
+   "h": 44.1
   },
   "석류관": {
    "en": "Seongnyu Hall"
