@@ -51,3 +51,8 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+
+## 2026-12-09 RIG-004 — 승차 관절 회전 누적 수정
+- 공주대 검증판 `a33a4bd1b0a575424073a71b99a67f9f999a6fdf` (자체 PC/mobile QA 48258662487, Pages 48258662307 success)에서 캐릭터 및 회귀 코드 세 파일만 재사용. 기준 main `5e5e4d303e3fbac668749fbd22ff5e5db0b94568`, 열린 PR 0, 이전 QA 47761695046 및 Pages 47761695077 success. 군산대 기존 campus-tales QA 경로 및 starter-entry, 학교 데이터, 서버는 보존.
+- 군산대 실제 남녀 GLB 및 Three mixer 격리 V8 실행: 원본 repeat 0 UpperLegL quaternion drift 0.5366223274177674 실패, 후보 7200 단언 통과; 변경 JS 3개 구문 통과. 기존 avatar/browser test와 donor 이전 blob 일치, Three/loader/남녀 anims GLB 및 player/net blob 일치. 군산대 자체 신규 브라우저/Pages, 공개 URL, 실기기 FPS 및 실서버 멀티는 아직 미검증.
